@@ -45,7 +45,7 @@ Inspect every paragraph against these quantitative and structural checks before 
 - **Em-dash / parenthetical dash budget:** Count dashes (`—`, `–`, `--`, spaced hyphens). Allow at most **1 per ~150 words**; zero in casual replies, texts, or languages where em-dashes look translated.
 - **Triads & symmetric lists:** Flag every three-part list (`A, B, and C`), parallel `no X, no Y, no Z` chains, and stacked adjective/verb pairs (`fast, reliable, and scalable`).
 - **Sentence cadence variance:** Check word/clause length across consecutive sentences. If 3 or more adjacent sentences share nearly identical length (±4 words in English, or near-equal clause counts in character/analytic languages) or repeat the same syntactic opener, break the rhythm.
-- **Formatting tells:** Flag decorative bold lead-ins on bullet lists (`**Speed:** ...`), arrow bullets (`->` / `→`) in prose, decorative emojis, curly smart quotes pasted into plain editors, and headings immediately echoed in the first sentence.
+- **Formatting tells:** Flag decorative bold lead-ins on bullet lists (`**Speed:** ...` / full-width `**項目：** ...`), arrow bullets (`->` / `→`) in prose, decorative emojis, curly smart quotes pasted into plain editors, and headings immediately repeated in the first sentence.
 - **Lexical & translationese scan:** Flag stock AI hype words, avoided simple copulas (`serves as` instead of `is`), vague attributions (`researchers say`), `-ing` participial tack-ons, and literal foreign calques (loaded from [references/lexical-and-multilingual.md](references/lexical-and-multilingual.md)).
 
 ### Phase 3: Rewrite by Meaning
@@ -71,4 +71,4 @@ If any tell remains, fix it and run another pass. **Stop after 4 passes**—dimi
 Read the final draft aloud (mentally or literally) in the target language and check against [references/genre-registers.md](references/genre-registers.md):
 - Does this sound like a real native practitioner writing in this specific venue, or like translated/polished LLM output?
 - Are greeting, closing, formality level, contractions, and punctuation idiomatic for that culture and platform?
-- Are all numbers, quotes, links, and facts identical to the source inputs (zero hallucinations, zero softened uncertainty)?
+- Are all numbers, quotes, links, and facts identical to the source inputs (zero hallucinations, zero hidden uncertainty)?

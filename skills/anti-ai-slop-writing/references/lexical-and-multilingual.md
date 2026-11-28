@@ -15,7 +15,7 @@ Instead of hunting only one word list, flag any word or phrase fitting these fou
 
 ### A. Puffery & False Grandeur
 Words that inflate ordinary software, business, or everyday actions into historic turning points.
-- *Signals:* Claims that a routine change is revolutionary, landmark, transformative, pivotal, vital, or enduring.
+- *Signals:* Claims that a routine change is `revolutionary`, `landmark`, `transformative`, `pivotal`, `vital`, or `enduring`.
 - *Fix:* Name what changed, by how much, and for whom.
 
 ### B. Avoided Simple Copulas & Weak Verb Substitution

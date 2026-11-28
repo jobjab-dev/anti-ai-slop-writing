@@ -3,7 +3,7 @@
 AI models across languages default to symmetrical, theatrical sentence skeletons. These patterns trigger reader skepticism even when individual words look normal.
 
 ## 1. Negative Parallelism (`not X, but Y`) & Escape Hatches
-Denying an unasked premise to make the real point sound profound. Common forms across languages:
+Denying an unasked premise to make the real point sound deep. Common forms across languages:
 - `not X, but Y` / `not just X, it's Y` / `less about X, more about Y`
 - `rather than X, it is Y` / `far from X, it's Y`
 - `isn't a X — it's a Y` / `wasn't simply X; it became Y`
@@ -22,9 +22,9 @@ Denying an unasked premise to make the real point sound profound. Common forms a
 *After:* "Collecting more logs wastes storage unless your queries isolate why a request failed."
 
 ## 2. Punchy One-Line Closers & Fragments
-Ending paragraphs, sections, or whole pieces with a dramatic short sentence or isolated fragment meant to feel mic-drop profound.
+Ending paragraphs, sections, or whole pieces with a dramatic short sentence or isolated fragment meant to feel like a mic-drop.
 - Patterns: `And that changes everything.` / `Full stop.` / `Nothing less.` / `Quietly.` / `Every single time.`
-- Fix: Either cut the closer (the preceding concrete sentence already landed the point) or merge the real conclusion into the paragraph body.
+- Fix: Either cut the closer (the preceding concrete sentence already landed the point) or fold the real takeaway into the paragraph body.
 
 *Before:* "Three teams migrated to the new queue last quarter, cutting p99 latency by 40ms. That's the difference."
 *After:* "Three teams migrated to the new queue last quarter and cut p99 latency by 40ms."
@@ -72,9 +72,9 @@ Tacking `..., highlighting...`, `..., underscoring...`, `..., paving the way for
 *After:* "The team shipped the cache patch on Friday, which cut cold-start API responses from 800ms to 190ms."
 
 ## 10. Formatting Tells & Decorative Scaffolding
-- **Bold lead-in lists (`**Item:** Explanation...`):** Default LLM list template. Use plain bullets, numbered steps when sequence matters, or merge 2–3 short points into prose.
+- **Bold lead-in lists (`**Item:** Explanation...` or full-width `**Item：** ...`):** Default LLM list template across Latin and CJK scripts. Use plain bullets, numbered steps when sequence matters, or merge 2–3 short points into prose.
 - **Arrow bullets (`->` / `→` in narrative prose):** Keep arrows for diagrams and state transitions, not prose lists.
-- **Decorative heading echoes:** Rewriting the heading verbatim in the first sentence right below it. Let the first sentence advance the thought instead of summarizing the heading.
+- **Decorative heading repeats:** Rewriting the heading verbatim in the first sentence right below it. Let the first sentence advance the thought instead of summarizing the heading.
 - **Curly/smart quotes (`“ ”`, `‘ ’`) & invisible markers:** Convert to straight quotes in code, CLI docs, and plain text unless publishing typographically typeset copy.
 
 ## 11. Hedged Both-Sidesing & Empty Synthesis
@@ -82,7 +82,7 @@ Wrapping up a topic with non-committal symmetry (`While X offers clear benefits,
 - Fix: Take the actual position supported by the evidence, state the specific condition under which X beats Y, or end when the evidence ends.
 
 ## 12. Chatbot Residue & Self-Referential Prose
-- **Chatbot openers/closers:** `Great question!`, `Certainly! Here is...`, `I hope this helps! Let me know if you'd like me to refine this further.` Strip completely from documents and deliverables.
+- **Chatbot openers/closers:** `Great question!`, `Certainly! Here is...`, `I hope this helps! Let me know if you'd like me to refine this further.` Strip completely from documents and handoffs.
 - **Writing about the document instead of the subject:** `This section explores...`, `Below, we will examine...`, `This document outlines...` Start directly with the subject itself.
 - **Re-explaining shared context:** Restating background the user already knows in replies. Answer the new question directly.
 - **Silent guesses & hedging disclaimers:** If a detail isn't verified, mark `[VERIFY: ...]` or ask instead of guessing plausibly.
