@@ -1,0 +1,24 @@
+---
+description: Strip AI-writing fingerprints ("not X, but Y", puffery, em-dash chains, uniform cadence, Thai translationese, stock openers/closers) from English and Thai prose across articles, social posts, emails, and announcements.
+globs: "**/*.{md,mdx,txt}"
+alwaysApply: false
+---
+
+# Anti-AI-Slop Writing Rules (EN + TH)
+
+Strip AI-generated sentence habits from English and Thai prose without inventing facts or flattening the author's voice.
+
+## Core Rules
+
+1. **Fix Target First**: Identify the venue (X, Reddit, LinkedIn, Facebook, Email, Blog, Technical/Academic), audience, and core claim before editing.
+2. **Rewrite by Meaning + Re-Scan Loop**: Never replace `"not X, but Y"` with `"less about X than Y"`. State the concrete claim directly, then re-scan the rewrite (max 4 passes) because rewrites reintroduce tells.
+3. **Preserve Truth**: Keep exact facts, numbers, names, and dates. Mark missing specifics as `[ADD: detail]` rather than inventing.
+4. **Cut Tells Across EN & TH**: Remove puffery (`pivotal`, `delve`, `tapestry`, `ยกระดับ`, `ปลดล็อกศักยภาพ`, `ไร้รอยต่อ`), Thai negative parallelisms (`ไม่เพียงแต่...แต่ยัง...`), stock openers/closers (`In today's fast-paced world`, `ในยุคดิจิทัล`, `กล่าวโดยสรุปคือ`), and decorative emoji bullet walls.
+5. **Em-Dash & Cadence Discipline**: Cap em dashes (`<= 1` per ~150 words, zero in `— not X, but Y`), vary sentence length naturally, and avoid fake typos or forced slang.
+
+## Reference Routing
+
+If `skills/anti-ai-slop-writing/references/` exists in this workspace, load ONLY the matching file:
+- English prose & structural tells -> `english-ai-tells.md`
+- Thai or bilingual EN/TH prose -> `thai-ai-tells.md`
+- Venue / tone calibration -> `genre-registers.md`
