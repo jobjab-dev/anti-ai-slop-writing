@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "scanner_version": "2.13.7",
+  "rules": [],
+  "fingerprints": [
+    {
+      "hash": "sha256:23395eb386aba60e60df30c469d152feaf510712e95d5b4161c1c3ffa4ecbbf9",
+      "rule_id": "AE1",
+      "file": "SKILL.md",
+      "reason": "Audited: SkillSpector static_parse_limit (AE1) on markdown reference links; no security risk"
+    },
+    {
+      "hash": "sha256:a3bd3351b2a0f604fe79ab8379a3e74eb87996e8a8996687bc4b5448cae646cc",
+      "rule_id": "AE1",
+      "file": "SKILL.md",
+      "reason": "Audited: SkillSpector static_parse_limit (AE1) on markdown reference links; no security risk"
+    }
+  ]
+}

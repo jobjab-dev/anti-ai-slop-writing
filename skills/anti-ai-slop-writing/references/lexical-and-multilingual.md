@@ -56,7 +56,7 @@ Never erase a human writer's voice in the name of cleanliness:
 
 ## 6. When NOT to Act
 Leave text untouched (or ask before rewriting) when:
-1. The user asks for a **single-line edit** or typo fix—never expand scope into a full rewrite.
+1. The user asks for a **single-line edit** or typo fix—never turn it into a full rewrite.
 2. The text is a **verbatim quote**, legal clause, regulatory notice, or compliance boilerplate.
 3. The passage is a **code block, CLI command, API schema, or structured template** where wording is fixed.
 4. The draft already passes the structural, lexical, and register checks—avoid busywork edits just to show changes.
