@@ -143,8 +143,8 @@ try {
 
         $SkillFiles = @(
             'skills/anti-ai-slop-writing/SKILL.md',
-            'skills/anti-ai-slop-writing/references/english-ai-tells.md',
-            'skills/anti-ai-slop-writing/references/thai-ai-tells.md',
+            'skills/anti-ai-slop-writing/references/structural-tells.md',
+            'skills/anti-ai-slop-writing/references/lexical-and-multilingual.md',
             'skills/anti-ai-slop-writing/references/genre-registers.md',
             'adapters/cursor/anti-ai-slop-writing.mdc',
             'adapters/copilot/copilot-instructions.md',
@@ -246,8 +246,8 @@ try {
     function Install-SkillBundle {
         param([string]$BaseRel)
         Copy-SkillFile 'skills/anti-ai-slop-writing/SKILL.md' "$BaseRel/SKILL.md"
-        Copy-SkillFile 'skills/anti-ai-slop-writing/references/english-ai-tells.md' "$BaseRel/references/english-ai-tells.md"
-        Copy-SkillFile 'skills/anti-ai-slop-writing/references/thai-ai-tells.md' "$BaseRel/references/thai-ai-tells.md"
+        Copy-SkillFile 'skills/anti-ai-slop-writing/references/structural-tells.md' "$BaseRel/references/structural-tells.md"
+        Copy-SkillFile 'skills/anti-ai-slop-writing/references/lexical-and-multilingual.md' "$BaseRel/references/lexical-and-multilingual.md"
         Copy-SkillFile 'skills/anti-ai-slop-writing/references/genre-registers.md' "$BaseRel/references/genre-registers.md"
     }
 
@@ -300,7 +300,7 @@ try {
 
     Write-Output ''
     Write-Output 'Done! Try prompting your AI agent with:'
-    Write-Output '  "De-slop this Thai/English post for LinkedIn using anti-ai-slop-writing."'
+    Write-Output '  "De-slop this LinkedIn post using anti-ai-slop-writing."'
 }
 finally {
     if ($TempDir -and (Test-Path -LiteralPath $TempDir)) {

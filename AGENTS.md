@@ -1,19 +1,18 @@
-# AGENTS.md — Anti-AI-Slop Writing (EN + TH)
+# AGENTS.md — Anti-AI-Slop Writing
 
-Strip AI-generated writing fingerprints from English and Thai prose (articles, X, Reddit, LinkedIn, Facebook, emails, newsletters) while preserving facts and voice.
+Use the `anti-ai-slop-writing` skill whenever writing, editing, or reviewing prose in any language across articles, emails, social posts, community replies, academic drafts, technical docs, or agent responses.
 
-## Core Rules
+## Core Workflow
 
-1. **Fix Target First**: Confirm venue, audience, and core claim before rewriting.
-2. **Rewrite by Meaning + Re-Scan Loop**: Do not swap `"not X, but Y"` for `"less about X than Y"`. State the assertion directly and re-scan your rewrite (up to 4 passes) until pattern hits reach zero.
-3. **Preserve Truth & Avoid Overcorrection**: Never invent stats or citations (`[ADD: detail]` when missing). Never inject fake typos or forced slang.
-4. **Cut EN & TH AI Tells**: Remove puffery (`pivotal`, `delve`, `tapestry`, `ยกระดับ`, `ปลดล็อกศักยภาพ`, `ไร้รอยต่อ`), Thai negative parallelisms (`ไม่เพียงแต่...แต่ยัง...`), stock openers/closers (`In today's fast-paced world`, `ในยุคดิจิทัล`, `กล่าวโดยสรุปคือ`), em-dash chains (`<= 1` per ~150 words), and uniform sentence cadence.
-5. **Match Venue Register**: Tailor formatting and tone to X, Reddit, LinkedIn, Facebook, Email, or Blog/Technical venues.
+1. Read [skills/anti-ai-slop-writing/SKILL.md](skills/anti-ai-slop-writing/SKILL.md) first for the 5-phase workflow (`Fix Target -> Mechanical & Structural Scan -> Rewrite by Meaning -> Fresh-Eyes Verify Loop (max 4 passes) -> Venue & Native Register Check`).
+2. Load only the reference file(s) relevant to the current task:
+   - [skills/anti-ai-slop-writing/references/structural-tells.md](skills/anti-ai-slop-writing/references/structural-tells.md) — negative parallelism, escape hatches, one-line closers, cadence, em-dash budget, triads, formatting tells, agent residue.
+   - [skills/anti-ai-slop-writing/references/lexical-and-multilingual.md](skills/anti-ai-slop-writing/references/lexical-and-multilingual.md) — cross-lingual translationese, lexical inflation categories, English benchmark watchlist, `[ADD: ...]` missing-fact rule, voice matching, and when not to act.
+   - [skills/anti-ai-slop-writing/references/genre-registers.md](skills/anti-ai-slop-writing/references/genre-registers.md) — register calibration across 7 global venues and cross-language typography/politeness rules.
 
-## Progressive Disclosure Routing
+## Non-Negotiable Rules
 
-When `skills/anti-ai-slop-writing/` is present, load ONLY the needed reference:
-- `skills/anti-ai-slop-writing/SKILL.md` — Core workflow loop, rules, and checklist.
-- `skills/anti-ai-slop-writing/references/english-ai-tells.md` — `"not X, but Y"` 3-way triage, puffery, cadence, em-dash rules.
-- `skills/anti-ai-slop-writing/references/thai-ai-tells.md` — Thai negative parallelisms, buzzwords, translationese, tone.
-- `skills/anti-ai-slop-writing/references/genre-registers.md` — X, Reddit, LinkedIn, Facebook, Email, Blog/Technical profiles.
+- Rules are global and language-agnostic: restore the native register of whichever language the user writes in.
+- Never swap banned words inside the same AI sentence skeleton; extract the meaning and rebuild cleanly.
+- Never invent metrics, citations, or anecdotes. Insert `[ADD: ...]` when facts are missing.
+- Keep user voice, intentional informality, and explicit single-line edit boundaries intact.

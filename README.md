@@ -1,82 +1,76 @@
-# anti-ai-slop-writing (`jobjab-dev/anti-ai-slop-writing`)
+# anti-ai-slop-writing
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Agent Skills Spec](https://img.shields.io/badge/Agent_Skills-Standard-emerald.svg)](skills/anti-ai-slop-writing/SKILL.md)
+Universal, language-agnostic AI Agent Skill for stripping LLM writing tells from prose in **any language**—without flattening human voice or inventing facts.
 
-Progressive Disclosure Agent Skill for removing AI writing tells (`"not X, but Y"`, puffery, em-dash chains, uniform cadence, Thai translationese, and stock skeletons) from English and Thai prose across articles, social posts, emails, and newsletters.
+> **Companion skill:** For web UI design, UX microcopy, clean code diffs, and repository docs/commits, use [`jobjab-dev/anti-ai-slop-ui`](https://github.com/jobjab-dev/anti-ai-slop-ui).
 
-For web UI design, UX microcopy, application code, and repo docs, see the companion skill [`jobjab-dev/anti-ai-slop-ui`](https://github.com/jobjab-dev/anti-ai-slop-ui).
+## What It Catches
 
-## Quick start
+- **Structural tells:** Negative parallelism (`not X, but Y` and escape hatches like `more than`, `beyond`, `at its core`), punchy one-line closers, throat-clearing intros, strawman opponents, forced three-item symmetry, uniform sentence cadence (±4 words), excessive em-dashes (>1 per ~150 words), stacked modifiers, `-ing` tack-ons, decorative `**Bold:**` bullets, hedged both-sidesing, and chatbot residue.
+- **Lexical bloat & translationese:** Inflated hype verbs/nouns/adjectives, avoided copulas (`serves as` instead of `is`), vague authority claims (`experts say`), literal English calques in non-English text, dropped zero-pronouns, textbook honorific stiffness, and unnecessary corporate loanwords.
+- **Register mismatches:** Calibrates output to 7 global venues (Academic, Work/Cold Email, Social/Microblog, Forum/Community, Technical Docs/README, Blog/Essay, Marketing/UX Copy) while matching the author's voice.
 
-```bash
-npx skills add jobjab-dev/anti-ai-slop-writing
+## Repository Structure
+
+```text
+anti-ai-slop-writing/
+├── skills/anti-ai-slop-writing/
+│   ├── SKILL.md                             # Global 5-phase workflow & routing
+│   └── references/
+│       ├── structural-tells.md              # 12 universal rhetorical & formatting tells
+│       ├── lexical-and-multilingual.md      # Translationese, puffery, voice, when not to act
+│       └── genre-registers.md               # 7 venue registers & cross-lingual typography
+├── adapters/
+│   ├── cursor/anti-ai-slop-writing.mdc      # Cursor rule adapter
+│   └── copilot/copilot-instructions.md      # GitHub Copilot adapter
+├── AGENTS.md                                # OpenCode / Codex / Antigravity root pointer
+├── install.sh                               # macOS / Linux installer
+└── install.ps1                              # Windows PowerShell installer
 ```
 
-Install into a project using the local scripts or remote one-liner:
+## Installation
+
+### macOS / Linux
 
 ```bash
-# macOS / Linux
-curl -fsSL https://raw.githubusercontent.com/jobjab-dev/anti-ai-slop-writing/main/install.sh | bash -s -- --all
+git clone https://github.com/jobjab-dev/anti-ai-slop-writing.git
+cd anti-ai-slop-writing
+chmod +x install.sh
+
+# Interactive selector or flags:
+./install.sh --claude        # Global (~/.claude/skills)
+./install.sh --antigravity   # Global (~/.gemini/antigravity/skills)
+./install.sh --cursor        # Current project (.cursor/)
+./install.sh --all           # Install for all supported tools
 ```
+
+### Windows (PowerShell)
 
 ```powershell
-# Windows PowerShell
-.\install.ps1 --claude --cursor
+git clone https://github.com/jobjab-dev/anti-ai-slop-writing.git
+cd anti-ai-slop-writing
+
+.\install.ps1 --claude
+.\install.ps1 --antigravity
+.\install.ps1 --cursor
 .\install.ps1 --all
 ```
 
-| Agent / IDE | Installed path | Source |
-|---|---|---|
-| Claude Code | `.claude/skills/anti-ai-slop-writing/` | `skills/anti-ai-slop-writing/` |
-| Antigravity / Codex | `.agents/skills/anti-ai-slop-writing/` + `AGENTS.md` | `skills/anti-ai-slop-writing/` + `AGENTS.md` |
-| Cursor | `.cursor/rules/anti-ai-slop-writing.mdc` | `adapters/cursor/anti-ai-slop-writing.mdc` |
-| Windsurf | `.windsurf/rules/anti-ai-slop-writing.md` | `AGENTS.md` |
-| GitHub Copilot | `.github/copilot-instructions.md` | `adapters/copilot/copilot-instructions.md` |
-| Cline | `.clinerules/anti-ai-slop-writing.md` | `AGENTS.md` |
-| Roo Code | `.roo/rules/anti-ai-slop-writing.md` | `AGENTS.md` |
+Run `./install.sh --help` or `.\install.ps1 --help` for custom `--target <dir>` and adapter options (`--codex`, `--opencode`, `--windsurf`, `--copilot`, `--agents`).
 
-## Progressive disclosure modules
+## Usage
 
-`SKILL.md` keeps the core rewrite-and-rescan loop concise and routes the agent to load only the needed reference:
-
-| File | Scope |
-|---|---|
-| [`skills/anti-ai-slop-writing/SKILL.md`](skills/anti-ai-slop-writing/SKILL.md) | Core workflow loop (max 4 re-scan passes), rules, and audit checklist |
-| [`references/english-ai-tells.md`](skills/anti-ai-slop-writing/references/english-ai-tells.md) | Three-way `"not X, but Y"` triage, puffery catalog, false ranges, cadence, em-dash budget |
-| [`references/thai-ai-tells.md`](skills/anti-ai-slop-writing/references/thai-ai-tells.md) | Thai negative parallelisms (`ไม่เพียงแต่...แต่ยัง...`), buzzwords (`ยกระดับ`, `ไร้รอยต่อ`), translationese |
-| [`references/genre-registers.md`](skills/anti-ai-slop-writing/references/genre-registers.md) | Venue calibration for X, Reddit, LinkedIn, Facebook, Email, Blog, and Technical/Academic prose |
-
-## Non-goals and limitations
-
-- Covers prose style and register only; does not verify external facts or replace human fact-checking.
-- Web UI components, CSS tokens, and software architecture rules live in [`anti-ai-slop-ui`](https://github.com/jobjab-dev/anti-ai-slop-ui).
-- Language-specific word lists target English and Thai; structural tells (`not X, but Y`, triads, uniform cadence) apply broadly across languages.
-
-## Repository layout
+Once installed, ask your agent to write or edit prose with the skill active:
 
 ```text
-.
-├── AGENTS.md
-├── LICENSE
-├── README.md
-├── install.ps1
-├── install.sh
-├── .gitignore
-├── adapters/
-│   ├── copilot/
-│   │   └── copilot-instructions.md
-│   └── cursor/
-│       └── anti-ai-slop-writing.mdc
-└── skills/
-    └── anti-ai-slop-writing/
-        ├── SKILL.md
-        └── references/
-            ├── english-ai-tells.md
-            ├── genre-registers.md
-            └── thai-ai-tells.md
+De-slop this LinkedIn post using anti-ai-slop-writing.
 ```
 
-## License
+```text
+Review this Japanese product announcement with anti-ai-slop-writing and keep our casual developer blog tone.
+```
 
-MIT — see [LICENSE](LICENSE).
+## Non-Goals
+
+- Does not invent missing data, quotes, or case studies—inserts `[ADD: ...]` tags instead.
+- Does not rewrite code blocks, legal boilerplate, verbatim quotes, or single-line fixes beyond what you asked to change.

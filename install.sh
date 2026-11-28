@@ -151,8 +151,8 @@ else
 
   SKILL_FILES=(
     "skills/anti-ai-slop-writing/SKILL.md"
-    "skills/anti-ai-slop-writing/references/english-ai-tells.md"
-    "skills/anti-ai-slop-writing/references/thai-ai-tells.md"
+    "skills/anti-ai-slop-writing/references/structural-tells.md"
+    "skills/anti-ai-slop-writing/references/lexical-and-multilingual.md"
     "skills/anti-ai-slop-writing/references/genre-registers.md"
     "adapters/cursor/anti-ai-slop-writing.mdc"
     "adapters/copilot/copilot-instructions.md"
@@ -249,8 +249,8 @@ merge_marked_file() {
 install_skill_bundle() {
   local base_dir="$1"
   copy_file "skills/anti-ai-slop-writing/SKILL.md" "${base_dir}/SKILL.md"
-  copy_file "skills/anti-ai-slop-writing/references/english-ai-tells.md" "${base_dir}/references/english-ai-tells.md"
-  copy_file "skills/anti-ai-slop-writing/references/thai-ai-tells.md" "${base_dir}/references/thai-ai-tells.md"
+  copy_file "skills/anti-ai-slop-writing/references/structural-tells.md" "${base_dir}/references/structural-tells.md"
+  copy_file "skills/anti-ai-slop-writing/references/lexical-and-multilingual.md" "${base_dir}/references/lexical-and-multilingual.md"
   copy_file "skills/anti-ai-slop-writing/references/genre-registers.md" "${base_dir}/references/genre-registers.md"
 }
 
@@ -303,4 +303,4 @@ fi
 
 log ""
 log "Done! Try prompting your AI agent with:"
-log '  "De-slop this Thai/English post for LinkedIn using anti-ai-slop-writing."'
+log '  "De-slop this LinkedIn post using anti-ai-slop-writing."'
